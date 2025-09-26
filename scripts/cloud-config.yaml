@@ -1,0 +1,12 @@
+#cloud-config
+packages:
+  - nginx
+  - nmap
+users:
+  - name: web
+    primary_group: web
+    groups: sudo
+    shell: /bin/bash
+    sudo: ['ALL=(ALL) NOPASSWD:ALL']
+    ssh-authorized-keys:
+      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC712Q+JkTDgtocuWakyfCndtVtX7XFfDDLhb+U6we7d+Glbm0wKvdWeV8QUafYOaz4Z7VjcVIJXylvMxxNacShNrIIqLNEefQlgHupuGq8Dct9jVLPx4PIQa1Q3l9uFZ6klAYRpRULtPGAAjdZ3tmlr+qQwIYnF9imvmg5tGKsk+WsfHfbny5GhmssNPV43xLdgO8MElOPm3wZnz9ddVEgtaEJxVOeJCzVYFGJt07D7mTOUXBnfEjBXWtuIRBYAPeOeMsUbz3dNocThkOqIslAaBRS3Z6QDBH6kxcD0Lz4Co/DePjvBXrYmVC6JEZSg0raw1+QeUUrf+JZ9wiqXSUSd7GNPMUBIUQe100yEnajj2wXSBTNn9KTjilCgEUZVHG+26vX3brIb2F+i8RPZmB5youwi5ziv4lcH7U/eU7rQaoUOjYMSgHMZiSgq2ckwqbY6vDPwvkZgr+tuYlu2+UACVAxSY1ATTu7R2PTdoxUk35DuGLVhWahGPL7FwrUf51ii1xYzgx3qKcfSMStI1L3N3q1I20POUb4hzvQ9rFybbNZeVQf4gHS1YIe5p+t/jsHSuYnFBkZLPkN/skkAM/QbZkqDxwN1rRNeMDLELORVKFAR9wjqCbmgJMzaXt9fGXd54Snfz4JmP9ORwFNSCK6rgjMi9UU1xoVOQZc4AN75w== lab4
